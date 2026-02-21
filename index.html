@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GE 3: GLO5 - Adjectives Worksheet</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #f3f4f6;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow-x: hidden;
+        }
+        .input-underline {
+            border-bottom: 2px solid #94a3b8;
+            outline: none;
+            padding: 0 5px;
+            transition: border-color 0.3s;
+            background: transparent;
+        }
+        .input-underline:focus {
+            border-color: #2563eb;
+        }
+        .score-circle {
+            width: 200px;
+            height: 200px;
+            border: 8px solid #dc2626;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 20px auto;
+            color: #dc2626;
+            font-weight: bold;
+            font-size: 40px;
+            text-align: center;
+            line-height: 1.2;
+        }
+        @media print {
+            .no-print { display: none; }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white p-8 rounded-xl shadow-lg border border-gray-200">
+        <!-- Official Header -->
+        <div class="text-center border-b-2 border-gray-800 pb-4 mb-6" id="secret-header">
+            <h1 class="text-xl font-bold uppercase">Preparatory Studies Center</h1>
+            <h2 class="text-lg font-semibold">General Foundation Program – GE 3</h2>
+            <p class="text-blue-600 font-bold mt-2">Learning Objectives: GE 3 - GLO5 (Adjectives)</p>
+        </div>
+
+        <!-- Student Info -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8 no-print">
+            <div class="flex flex-col">
+                <label class="text-sm font-bold text-gray-700">Name:</label>
+                <input type="text" class="border-b border-gray-400 focus:border-blue-500 outline-none">
+            </div>
+            <div class="flex flex-col">
+                <label class="text-sm font-bold text-gray-700">ID:</label>
+                <input type="text" class="border-b border-gray-400 focus:border-blue-500 outline-none">
+            </div>
+            <div class="flex flex-col">
+                <label class="text-sm font-bold text-gray-700">Group:</label>
+                <input type="text" class="border-b border-gray-400 focus:border-blue-500 outline-none">
+            </div>
+        </div>
+
+        <!-- Task 1 -->
+        <div class="mb-10">
+            <h3 class="bg-gray-800 text-white px-4 py-2 font-bold rounded mb-4">Task 1: Comparative and Superlative</h3>
+            <p class="italic text-gray-600 mb-6 font-medium">Complete the sentences with the correct form of adjectives given in parentheses.</p>
+            
+            <ol class="space-y-4 list-decimal list-inside text-lg">
+                <li>The Burj Khalifa is the <input type="text" data-ans="tallest" class="input-underline w-32 text-center" placeholder="(tall)"> building in the world.</li>
+                <li>My cap is <input type="text" data-ans="more expensive" class="input-underline w-40 text-center" placeholder="(expensive)"> than my dishdasha.</li>
+                <li>Watching television makes me <input type="text" data-ans="happier" class="input-underline w-32 text-center" placeholder="(happy)"> than doing homework.</li>
+                <li>Of all the souqs, Muttrah is the <input type="text" data-ans="busiest" class="input-underline w-32 text-center" placeholder="(busy)">.</li>
+                <li>The weather in Sur is <input type="text" data-ans="more humid" class="input-underline w-32 text-center" placeholder="(humid)"> than in Nizwa during summer.</li>
+                <li>Hamed is very <input type="text" data-ans="generous" class="input-underline w-32 text-center" placeholder="(generous)">; he always helps others.</li>
+                <li>Driving through the mountains is <input type="text" data-ans="more difficult" class="input-underline w-48 text-center" placeholder="(difficult)"> than driving along the coast.</li>
+                <li>This halwa tastes <input type="text" data-ans="better" class="input-underline w-32 text-center" placeholder="(good)"> than the halwa in the other package.</li>
+                <li>To me, math is the <input type="text" data-ans="most complex" class="input-underline w-40 text-center" placeholder="(complex)"> of all subjects.</li>
+                <li>Modern medicine is <input type="text" data-ans="more effective" class="input-underline w-40 text-center" placeholder="(effective)"> than traditional medicine.</li>
+            </ol>
+        </div>
+
+        <!-- Task 2 -->
+        <div class="mb-10">
+            <h3 class="bg-gray-800 text-white px-4 py-2 font-bold rounded mb-4">Task 2: Gradable vs Non-gradable</h3>
+            <p class="italic text-gray-600 mb-6 font-medium">Identify the adjective and its type (Gradable or Non-gradable).</p>
+            
+            <div class="space-y-6">
+                <div class="p-3 bg-gray-50 rounded border border-gray-200">
+                    <p class="mb-2">1. In July, the weather in Muscat is usually <b>hot</b>.</p>
+                    <div class="flex flex-wrap gap-4 items-center">
+                        <span>Adjective:</span> <input type="text" data-ans="hot" class="input-underline w-32 text-center">
+                        <span>Type:</span>
+                        <select data-ans="gradable" class="border border-gray-300 rounded p-1">
+                            <option value="">Select...</option>
+                            <option value="gradable">Gradable</option>
+                            <option value="non-gradable">Non-gradable</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="p-3 bg-gray-50 rounded border border-gray-200">
+                    <p class="mb-2">2. Her recitation of the poem during the school competition was <b>perfect</b>.</p>
+                    <div class="flex flex-wrap gap-4 items-center">
+                        <span>Adjective:</span> <input type="text" data-ans="perfect" class="input-underline w-32 text-center">
+                        <span>Type:</span>
+                        <select data-ans="non-gradable" class="border border-gray-300 rounded p-1">
+                            <option value="">Select...</option>
+                            <option value="gradable">Gradable</option>
+                            <option value="non-gradable">Non-gradable</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="p-3 bg-gray-50 rounded border border-gray-200">
+                    <p class="mb-2">3. The water in Wadi Bani Khalid was <b>freezing</b>.</p>
+                    <div class="flex flex-wrap gap-4 items-center">
+                        <span>Adjective:</span> <input type="text" data-ans="freezing" class="input-underline w-32 text-center">
+                        <span>Type:</span>
+                        <select data-ans="non-gradable" class="border border-gray-300 rounded p-1">
+                            <option value="">Select...</option>
+                            <option value="gradable">Gradable</option>
+                            <option value="non-gradable">Non-gradable</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="p-3 bg-gray-50 rounded border border-gray-200">
+                    <p class="mb-2">4. The people of Ibra are very <b>friendly</b>.</p>
+                    <div class="flex flex-wrap gap-4 items-center">
+                        <span>Adjective:</span> <input type="text" data-ans="friendly" class="input-underline w-32 text-center">
+                        <span>Type:</span>
+                        <select data-ans="gradable" class="border border-gray-300 rounded p-1">
+                            <option value="">Select...</option>
+                            <option value="gradable">Gradable</option>
+                            <option value="non-gradable">Non-gradable</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="p-3 bg-gray-50 rounded border border-gray-200">
+                    <p class="mb-2">5. Due to exhaustion, my friend fell <b>unconscious</b>.</p>
+                    <div class="flex flex-wrap gap-4 items-center">
+                        <span>Adjective:</span> <input type="text" data-ans="unconscious" class="input-underline w-32 text-center">
+                        <span>Type:</span>
+                        <select data-ans="non-gradable" class="border border-gray-300 rounded p-1">
+                            <option value="">Select...</option>
+                            <option value="gradable">Gradable</option>
+                            <option value="non-gradable">Non-gradable</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Submit Button -->
+        <div class="text-center mb-10 no-print">
+            <button onclick="calculateScore()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-10 rounded-full shadow-lg transition transform active:scale-95">
+                Submit Worksheet
+            </button>
+        </div>
+
+        <!-- Result Score Circle -->
+        <div id="score-container" class="hidden text-center pb-10">
+            <div class="score-circle" id="circle-display">
+                0 / 20
+            </div>
+            <p class="text-gray-500 italic mt-2">Worksheet Submitted Successfully</p>
+        </div>
+    </div>
+
+    <script>
+        // Scoring Logic
+        function calculateScore() {
+            let score = 0;
+            
+            // Task 1: Check Blanks
+            const task1Inputs = document.querySelectorAll('ol input[type="text"]');
+            task1Inputs.forEach(input => {
+                const userVal = input.value.trim().toLowerCase();
+                const correctVal = input.getAttribute('data-ans').toLowerCase();
+                if(userVal === correctVal) score++;
+            });
+
+            // Task 2: Check Adjective Inputs
+            const task2Inputs = document.querySelectorAll('div.p-3 input[type="text"]');
+            task2Inputs.forEach(input => {
+                const userVal = input.value.trim().toLowerCase();
+                const correctVal = input.getAttribute('data-ans').toLowerCase();
+                if(userVal === correctVal) score++;
+            });
+
+            // Task 2: Check Dropdowns
+            const task2Selects = document.querySelectorAll('select');
+            task2Selects.forEach(sel => {
+                const userVal = sel.value;
+                const correctVal = sel.getAttribute('data-ans');
+                if(userVal === correctVal) score++;
+            });
+
+            const finalTotal = 20;
+
+            document.getElementById('score-container').classList.remove('hidden');
+            document.getElementById('circle-display').innerHTML = `Score<br>${score} / ${finalTotal}`;
+            
+            window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+            
+            const allInputs = document.querySelectorAll('input, select, button');
+            allInputs.forEach(el => {
+                if(el.id !== 'circle-display') el.disabled = true;
+                if(el.tagName === 'BUTTON') el.classList.add('opacity-50', 'cursor-not-allowed');
+            });
+        }
+    </script>
+</body>
+</html>
